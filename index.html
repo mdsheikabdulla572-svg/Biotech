@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#071b2b" />
+  <meta name="description" content="BIOVERSE 3D — explore biotechnology laboratory equipment through interactive 3D learning." />
+  <title>BIOVERSE 3D | Explore Biotechnology</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="BIOVERSE 3D home">
+      <span class="brand-mark"><span></span><span></span><span></span></span>
+      <span>BIOVERSE <b>3D</b></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#home" data-i18n="navHome">Home</a>
+      <a href="#equipment" data-i18n="navEquipment">Equipment</a>
+      <a href="#how" data-i18n="navHow">How it works</a>
+      <a href="#about" data-i18n="navAbout">About</a>
+    </nav>
+    <div class="top-actions">
+      <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch language">தமிழ்</button>
+      <a class="sign-in" href="#login" data-i18n="signIn">Sign in</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="eyebrow">THE INTERACTIVE BIOTECH LAB</span></div>
+        <h1><span data-i18n="heroLine1">Explore the science</span><br><em data-i18n="heroLine2">behind the lab.</em></h1>
+        <p class="hero-description" data-i18n="heroDescription">Discover biotechnology equipment through interactive 3D models, clear scientific explanations and bilingual learning.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#equipment"><span data-i18n="exploreEquipment">Explore equipment</span><span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="#how"><span data-i18n="seeHow">See how it works</span><span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-avatars"><span>3D</span><span>TA</span><span>EN</span></div>
+          <span data-i18n="heroProof">A clearer way to learn biotechnology</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative 3D laboratory illustration">
+        <div class="hero-orbit orbit-a"></div><div class="hero-orbit orbit-b"></div>
+        <div class="hero-glass-card">
+          <div class="art-topline"><span class="live-indicator"></span><span>VIRTUAL LAB / 001</span><span class="art-cross">✳</span></div>
+          <div class="hero-object" id="heroObject">
+            <div class="object-ring ring-one"></div><div class="object-ring ring-two"></div>
+            <div class="object-core"><span class="core-shine"></span><span class="core-label">BIO</span></div>
+            <div class="orbit-node node-one"></div><div class="orbit-node node-two"></div><div class="orbit-node node-three"></div>
+          </div>
+          <div class="art-caption"><div><strong>Explore in 3D</strong><small>Rotate · Zoom · Discover</small></div><span class="caption-arrow">↗</span></div>
+        </div>
+        <div class="floating-note note-top"><span class="note-icon">✦</span><span>Learn visually</span></div>
+        <div class="floating-note note-bottom"><span class="note-pulse"></span><span>Tamil + English</span></div>
+      </div>
+      <div class="hero-index">01 <span>—</span> 04</div>
+    </section>
+
+    <section class="metrics section-wrap" aria-label="Platform highlights">
+      <div><strong>10<span>+</span></strong><small data-i18n="metricEquipment">Equipment topics</small></div>
+      <div><strong>02</strong><small data-i18n="metricLanguages">Learning languages</small></div>
+      <div><strong>360°</strong><small data-i18n="metricExplore">Explore from every angle</small></div>
+      <div class="metrics-note"><span class="tiny-star">✳</span><span data-i18n="metricNote">Built for curious biotech learners.</span></div>
+    </section>
+
+    <section class="equipment-section section-wrap" id="equipment">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="collectionEyebrow">THE EQUIPMENT LIBRARY</span></div>
+          <h2 data-i18n="collectionTitle">Your lab, <em>unlocked.</em></h2>
+          <p data-i18n="collectionDescription">Choose an instrument to explore its purpose, key parts and working principle.</p></div>
+        <div class="library-count"><strong id="equipmentCount">10</strong><span data-i18n="libraryCountLabel">learning modules</span></div>
+      </div>
+      <div class="library-tools">
+        <label class="search-field"><span>⌕</span><input id="equipmentSearch" type="search" placeholder="Search equipment..." data-i18n-placeholder="searchPlaceholder" /></label>
+        <div class="filter-list" id="filterList" aria-label="Filter equipment">
+          <button class="filter-chip active" data-filter="All" data-i18n="filterAll">All</button>
+          <button class="filter-chip" data-filter="Mixing" data-i18n="filterMixing">Mixing</button>
+          <button class="filter-chip" data-filter="Separation" data-i18n="filterSeparation">Separation</button>
+          <button class="filter-chip" data-filter="Bioprocess" data-i18n="filterBioprocess">Bioprocess</button>
+          <button class="filter-chip" data-filter="Analysis" data-i18n="filterAnalysis">Analysis</button>
+        </div>
+      </div>
+      <div class="equipment-grid" id="equipmentGrid"></div>
+      <div class="empty-state hidden" id="emptyState" data-i18n="emptyState">No equipment matches your search. Try another name.</div>
+    </section>
+
+    <section class="learning-band section-wrap" id="how">
+      <div class="band-copy"><div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="learningEyebrow">LEARN BY EXPLORING</span></div>
+        <h2 data-i18n="learningTitle">From a name on a page<br>to <em>the whole picture.</em></h2>
+        <p data-i18n="learningDescription">Each equipment module is designed to connect the instrument you see with the science behind it.</p>
+        <a class="text-link" href="#equipment"><span data-i18n="browseLibrary">Browse the library</span> <b>↗</b></a>
+      </div>
+      <div class="learning-steps">
+        <article><span class="step-number">01</span><div class="step-symbol">◉</div><div><h3 data-i18n="stepOneTitle">Explore the model</h3><p data-i18n="stepOneText">Rotate and inspect the equipment in an interactive 3D viewer.</p></div></article>
+        <article><span class="step-number">02</span><div class="step-symbol">⌘</div><div><h3 data-i18n="stepTwoTitle">Understand the parts</h3><p data-i18n="stepTwoText">Identify important components and learn what each one does.</p></div></article>
+        <article><span class="step-number">03</span><div class="step-symbol">↗</div><div><h3 data-i18n="stepThreeTitle">Connect the science</h3><p data-i18n="stepThreeText">Read the working principle, applications and safety notes.</p></div></article>
+      </div>
+    </section>
+
+    <section class="about-section section-wrap" id="about">
+      <div class="about-card"><div class="about-symbol">B<span>3D</span></div><div><div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="aboutEyebrow">OUR PURPOSE</span></div><h2 data-i18n="aboutTitle">Biotechnology should feel <em>within reach.</em></h2><p data-i18n="aboutDescription">BIOVERSE 3D is a bilingual learning concept that makes laboratory equipment easier to explore, understand and remember.</p></div><div class="about-side"><span>01 / 2026</span><span>LEARN · EXPLORE · DISCOVER</span></div></div>
+    </section>
+  </main>
+
+  <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark"><span></span><span></span><span></span></span><span>BIOVERSE <b>3D</b></span></a><p data-i18n="footerText">A learning space for the next generation of biotech explorers.</p><a href="#home" class="back-top">↑ <span data-i18n="backTop">Back to top</span></a></footer>
+
+  <div class="modal-backdrop hidden" id="equipmentModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="equipment-modal">
+      <button class="modal-close" id="modalClose" aria-label="Close details">×</button>
+      <div class="modal-visual"><div class="viewer-toolbar"><span class="viewer-label"><i></i><span data-i18n="interactiveModel">INTERACTIVE MODEL</span></span><button id="resetView" type="button" data-i18n="resetView">Reset view ↺</button></div><div class="three-viewer" id="threeViewer"><div class="viewer-fallback"><span>◈</span><small>Loading 3D model…</small></div></div><div class="viewer-hint" data-i18n="viewerHint">Drag to rotate · Scroll to zoom</div></div>
+      <div class="modal-content"><div class="eyebrow"><span class="eyebrow-dot"></span><span id="modalCategory">EQUIPMENT</span></div><h2 id="modalTitle">Centrifuge</h2><p id="modalDescription"></p><div class="detail-tabs"><button class="detail-tab active" data-tab="principle" data-i18n="tabPrinciple">Principle</button><button class="detail-tab" data-tab="parts" data-i18n="tabParts">Key parts</button><button class="detail-tab" data-tab="applications" data-i18n="tabApplications">Applications</button></div><div class="tab-content" id="tabContent"></div><div class="modal-footnote"><span>ⓘ</span><span data-i18n="educationalNote">Educational overview only. Always follow your institution's approved SOPs and equipment manual.</span></div></div>
+    </div>
+  </div>
+
+  <div class="toast hidden" id="toast"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
