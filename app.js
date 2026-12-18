@@ -203,6 +203,13 @@ function create3DViewer(item){
   cyl(.28,.28,.18,metal,.58,.82,0);box(.5,.55,.12,dark,.8,.45,.25);
   break;
  }
+ if(!["centrifuge","vortex","incubator","stirrer","fermenter","autoclave","spectro","microscope","laminar","rotavap"].includes(item.id)){
+  if(item.id==="petri"||item.id==="colony"){cyl(.72,.72,.12,glass,0,.35,0,48);cyl(.68,.68,.025,mint,0,.43,0,48);torus(.72,.035,white,0,.42,0);}
+  else if(item.id==="testtube"||item.id==="micropipette"){cyl(.16,.16,1.55,glass,0,1.0,0,24);cyl(.16,.16,.08,mint,0,1.8,0,24);}
+  else if(item.id==="beaker"){cyl(.58,.48,1.1,glass,0,.75,0,40);torus(.57,.035,metal,0,1.3,0);box(.2,.12,.35,glass,.48,1.22,0);}
+  else if(item.id==="fridge"||item.id==="balance"||item.id==="phmeter"){box(1.35,1.8,1.0,white,0,.95,0);box(.95,1.2,.05,glass,0,1.0,.53);box(.28,.18,.05,mint,.48,1.8,.55);}
+  else {box(1.55,.35,1.2,dark,0,.3,0);box(1.2,.9,.9,white,0,.9,0);cyl(.38,.38,.12,mint,0,1.42,0);}
+ }
  const gridHelper=new THREE.GridHelper(6,16,0x286071,0x173c4b);gridHelper.position.y=-.025;scene.add(gridHelper);
  let frame=0,disposed=false;
  const resize=()=>{if(disposed)return;const w=container.clientWidth,h=container.clientHeight;if(!w||!h)return;camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h);};
