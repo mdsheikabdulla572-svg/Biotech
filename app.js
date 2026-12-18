@@ -62,9 +62,9 @@ function renderEquipment(){
   const matchesQuery=[item.name,item.ta,item.category,item.desc].join(" ").toLowerCase().includes(query);
   return matchesFilter&&matchesQuery;
  });
- grid.innerHTML=filtered.map((item,index)=>`<button class="equipment-card" type="button" data-id="${item.id}" aria-label="Explore ${item.name}">
-  <div class="card-top"><span class="card-icon">${item.icon}</span><span class="card-index">EQ / ${String(item.id==="centrifuge"?1:equipment.indexOf(item)+1).padStart(2,"0")}</span></div>
-  <div class="card-bottom"><div><span class="card-category">${item.category}</span><h3>${language==="en"?item.name:item.ta}</h3></div><span class="card-arrow">↗</span></div></button>`).join("");
+ grid.innerHTML=filtered.map(item=>`<button class="equipment-card" type="button" data-id="${item.id}" aria-label="Explore ${item.name}">
+  <div class="card-top"><span class="card-index">BIOVERSE / EQ-${String(equipment.indexOf(item)+1).padStart(2,"0")}</span></div>
+  <div class="card-bottom"><img class="card-thumb" src="${equipmentThumb(item)}" alt="" loading="lazy"><div class="card-info"><span class="card-category">${item.category}</span><h3>${language==="en"?item.name:item.ta}</h3></div><span class="card-arrow">↗</span></div></button>`).join("");
  document.querySelector("#equipmentCount").textContent=String(filtered.length).padStart(2,"0");
  document.querySelector("#emptyState").classList.toggle("hidden",filtered.length!==0);
  grid.querySelectorAll(".equipment-card").forEach(card=>card.addEventListener("click",()=>openEquipment(card.dataset.id)));
