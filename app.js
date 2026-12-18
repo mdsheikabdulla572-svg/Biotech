@@ -61,6 +61,11 @@ function setFilter(filter){
 document.querySelector("#filterList").addEventListener("click",e=>{const button=e.target.closest("[data-filter]");if(button)setFilter(button.dataset.filter);});
 searchInput.addEventListener("input",renderEquipment);
 document.querySelector("#languageToggle").addEventListener("click",()=>{language=language==="en"?"ta":"en";renderText();});
+document.querySelector("#signInButton").addEventListener("click",()=>{
+ toast.textContent=language==="en"?"Google sign-in will be connected in the next development step.":"Google உள்நுழைவு அடுத்த development கட்டத்தில் இணைக்கப்படும்.";
+ toast.classList.remove("hidden");
+ window.setTimeout(()=>toast.classList.add("hidden"),3200);
+});
 document.querySelector("#menuToggle").addEventListener("click",()=>document.querySelector(".desktop-nav").classList.toggle("open"));
 document.querySelectorAll(".desktop-nav a").forEach(a=>a.addEventListener("click",()=>document.querySelector(".desktop-nav").classList.remove("open")));
 document.querySelector("#modalClose").addEventListener("click",closeModal);
