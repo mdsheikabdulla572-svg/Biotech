@@ -15,3 +15,32 @@
 .card-arrow{position:absolute;right:17px;top:15px;font-size:15px;opacity:.75}
 @media(max-width:900px){.equipment-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.equipment-grid{grid-template-columns:1fr 1fr;gap:9px}.equipment-card{min-height:132px;padding:12px}.card-bottom{grid-template-columns:54px minmax(0,1fr);gap:9px}.card-thumb{width:54px;height:54px}.card-bottom h3{font-size:12px}.card-index{font-size:7px}.card-category{font-size:7px}}
+
+/* BIOVERSE 3D — Midnight blue / violet professional theme */
+:root{
+ --bg:#080d1b!important;--panel:#111a2d!important;--panel2:#17243b!important;
+ --line:rgba(166,190,235,.16)!important;--text:#f2f5ff!important;
+ --muted:#a5b2cb!important;--mint:#79a8ff!important;--cyan:#a78bfa!important;
+ --ink:#101a30!important;--paper:#f4f6ff!important;
+}
+body{background:radial-gradient(ellipse at 78% 4%,rgba(92,104,196,.14),transparent 34%),#080d1b!important;color:#f2f5ff!important}
+.ambient-one{background:#6478e8!important;opacity:.18!important}
+.ambient-two{background:#3996e8!important;opacity:.15!important}
+.topbar{background:rgba(8,13,27,.92)!important;border-color:rgba(166,190,235,.16)!important}
+.brand b,.eyebrow,.hero h1 em,.section-heading h2 em,.band-copy h2 em,.about-card h2 em,
+.text-link,.card-arrow,.back-top{color:#8eb5ff!important}
+.brand-mark{border-color:rgba(142,181,255,.6)!important}
+.brand-mark span,.eyebrow-dot,.live-indicator{background:#8eb5ff!important;box-shadow:0 0 13px rgba(142,181,255,.65)!important}
+.sign-in,.button-primary{background:linear-gradient(110deg,#477fe8,#8068dc)!important;color:#fff!important;border-color:transparent!important}
+.language-toggle,.sign-in,.filter-chip{border-color:rgba(166,190,235,.22)!important}
+.equipment-card{background:linear-gradient(145deg,#17233b,#101a2d)!important;border-color:rgba(151,177,230,.18)!important}
+.equipment-card:hover{background:linear-gradient(145deg,#202f50,#14213a)!important;border-color:#7da7ff!important;box-shadow:0 14px 34px rgba(34,65,130,.22)!important}
+.card-icon,.step-symbol{background:#26375b!important;color:#a9c6ff!important}
+.card-category{color:#a9baff!important}
+.card-thumb{border-color:rgba(142,181,255,.28)!important}
+.learning-band{background:linear-gradient(120deg,#17233b,#101a2d)!important}
+.modal-backdrop{background:rgba(3,7,18,.86)!important}
+.equipment-modal{background:#111a2d!important;border-color:#35466b!important}
+.filter-chip.active,.filter-chip[aria-pressed="true"]{background:#344d80!important;color:#fff!important;border-color:#789fff!important}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #a78bfa!important;outline-offset:3px}
+@media(max-width:560px){.topbar{background:rgba(8,13,27,.97)!important}}
